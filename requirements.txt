@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+fastapi
+uvicorn
+loguru
+ccxt
+pandas
+numpy
+pydantic
+pytest
+python-dotenv
+httpx
+websocket-client
+pyarrow
